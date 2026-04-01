@@ -1,18 +1,15 @@
 {
   "name": "figbridge-server",
-  "version": "1.0.0",
-  "description": "FigBridge capture server — Playwright-based DOM extractor",
+  "version": "2.0.0",
+  "description": "FigBridge capture server",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^4.18.2",
     "cors": "^2.8.5",
-    "playwright": "^1.44.0",
-    "sharp": "^0.33.4",
-    "axios": "^1.7.2"
+    "puppeteer": "^22.0.0"
   },
   "engines": {
     "node": ">=18.0.0"
